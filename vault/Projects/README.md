@@ -2,31 +2,36 @@
 
 ## Purpose
 
-Maintain project pages and project continuity.
+Project continuity hub for active, strategic, support, and concept-stage projects in the myGENE ecosystem.
 
-## Typical Contents
+## Contents
 
-- Project purpose
-- Status
-- Owner
-- Milestones
-- Risks and blockers
-- Decisions
-- Documents
-- Related people and organizations
-- Agent notes
-
-## Relationship to myGENE Memory
-
-Project notes map to myGENE project memory. Stable updates should align with `memory/projects/project_registry.md` and future per-project memory files.
+- Project notes
+- Status summaries
+- Owners and dependencies
+- Risks and milestones
+- Related decisions
+- Related projects and open questions
 
 ## Naming Conventions
 
-- Use project name: `<Project Name>.md`.
-- Use subpages only when a project becomes large.
+- <Project Name>.md
+- <Project Name> - <Subtopic>.md
+
+## Relationship to myGENE Memory
+
+Project notes map to myGENE project memory and should align with memory/projects/project_registry.md. Unknown details should remain marked as unknown.
 
 ## Examples
 
-- `myGENE.md`
-- `Digicom.md`
-- `Dream Forest Baguio.md`
+- myGENE.md
+- Digicom.md
+- Family Office OS.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

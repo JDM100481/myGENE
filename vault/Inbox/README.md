@@ -2,28 +2,35 @@
 
 ## Purpose
 
-Temporary capture area for unprocessed notes, ideas, snippets, imports, and drafts.
+Temporary capture area for unprocessed notes, snippets, drafts, ideas, and agent outputs awaiting review.
 
-## Typical Contents
+## Contents
 
 - Quick captures
 - Draft notes
-- Imported snippets
 - Unsorted ideas
+- Imported snippets
 - Agent outputs awaiting review
-- Documents awaiting classification
-
-## Relationship to myGENE Memory
-
-Inbox items are not verified myGENE memory. They must be reviewed before promotion to long-term, project, relationship, decision, or document memory.
+- Items needing classification
 
 ## Naming Conventions
 
-- Use date plus short title: `YYYY-MM-DD - <Short Title>.md`.
-- If uncertain, use: `YYYY-MM-DD - Inbox Capture.md`.
+- YYYY-MM-DD - Inbox - <Short Topic>.md
+- Capture - <Short Topic>.md
+
+## Relationship to myGENE Memory
+
+Inbox items are not verified myGENE memory. They must be reviewed before promotion to project, decision, relationship, document, or long-term memory.
 
 ## Examples
 
-- `2026-05-25 - Inbox Capture.md`
-- `2026-05-25 - Idea - Daily Briefing.md`
-- `2026-05-25 - Imported Notes.md`
+- 2026-05-25 - Inbox - Digicom Idea.md
+- Capture - Advisor Question.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

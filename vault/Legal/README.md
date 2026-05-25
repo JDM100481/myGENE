@@ -2,30 +2,36 @@
 
 ## Purpose
 
-Store legal notes, document summaries, issue spotting, compliance checklists, referral packets, and escalation summaries.
+Legal knowledge workspace for matter notes, issue spotting, document summaries, compliance checklists, referral packets, and escalation summaries.
 
-## Typical Contents
+## Contents
 
+- Legal matter notes
 - Contract triage notes
-- Legal issue summaries
 - Compliance checklists
 - AskAbogado referral packets
 - DMCV escalation summaries
-- Deadlines and obligations
-- Source document references
-
-## Relationship to myGENE Memory
-
-Legal notes may update document memory, decision memory, relationship memory, or project memory. Legal notes are information and workflow support, not final legal advice.
+- Legal document references
 
 ## Naming Conventions
 
-- Use matter or document name: `<Matter Name>.md`.
-- For referrals: `Referral - <Matter Name>.md`.
-- For escalations: `DMCV Escalation - <Matter Name>.md`.
+- YYYY-MM-DD - Legal Matter - <Matter>.md
+- <Matter Name>.md
+- Referral Packet - <Matter>.md
+
+## Relationship to myGENE Memory
+
+Legal notes support document memory, decision memory, relationship memory, and project memory. They provide legal information and organization only, not final legal advice.
 
 ## Examples
 
-- `Contract Triage - Vendor Agreement.md`
-- `Referral - AskAbogado - Property Matter.md`
-- `DMCV Escalation - Data Privacy Review.md`
+- 2026-05-25 - Legal Matter - Digicom Privacy Review.md
+- Referral Packet - Property Contract Review.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

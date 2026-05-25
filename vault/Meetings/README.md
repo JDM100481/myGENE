@@ -2,29 +2,35 @@
 
 ## Purpose
 
-Store meeting briefs, notes, decisions, follow-ups, and referenced documents.
+Meeting preparation and meeting memory for agendas, notes, decisions, follow-ups, referenced documents, and relationship updates.
 
-## Typical Contents
+## Contents
 
-- Meeting purpose
-- Attendees
-- Agenda
-- Notes
-- Decisions
-- Follow-ups
-- Risks
+- Meeting agendas
+- Attendee lists
+- Meeting notes
+- Decisions and follow-ups
+- Risks and blockers
 - Documents referenced
-
-## Relationship to myGENE Memory
-
-Meeting notes can update project memory, relationship memory, decision memory, or document memory after review.
 
 ## Naming Conventions
 
-- Use date plus meeting name: `YYYY-MM-DD - <Meeting Name>.md`.
-- Include project or organization name when useful.
+- YYYY-MM-DD - Meeting - <Topic>.md
+- YYYY-MM-DD - <Organization or Person> - <Topic>.md
+
+## Relationship to myGENE Memory
+
+Meeting notes are source material for project updates, relationship updates, decision records, and document memory. Important facts must be separated from assumptions.
 
 ## Examples
 
-- `2026-05-25 - Digicom Architecture Review.md`
-- `2026-05-26 - DMCV Legal Check-in.md`
+- 2026-05-25 - Meeting - Digicom MVP Scope.md
+- 2026-05-25 - Advisor - Property Review.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

@@ -2,29 +2,37 @@
 
 ## Purpose
 
-Store general knowledge, frameworks, principles, research, and reusable reference notes.
+General knowledge base for research, frameworks, concepts, checklists, lessons, and reusable reference material.
 
-## Typical Contents
+## Contents
 
-- Founder profile references
-- Operating principles
 - Research notes
 - Frameworks
-- Architecture concepts
+- Concept notes
+- Operating principles
 - Reusable checklists
 - Source summaries
 
-## Relationship to myGENE Memory
-
-Knowledge notes may inform long-term memory, skills, workflows, and decision records after review.
-
 ## Naming Conventions
 
-- Use clear topic names: `<Topic>.md`.
-- Use source-specific names for summaries: `Source - <Title>.md`.
+- <Topic>.md
+- <Domain> - <Topic>.md
+- YYYY-MM-DD - Knowledge - <Topic>.md
+
+## Relationship to myGENE Memory
+
+Knowledge notes may inform long-term memory, skills, workflows, and decisions after review. Raw research should not be treated as verified memory until assessed.
 
 ## Examples
 
-- `Founder Operating Principles.md`
-- `Privacy by Default.md`
-- `Source - Digital Identity Notes.md`
+- MVP Principles.md
+- Digital Identity - Trust Model.md
+- Family Office - Stewardship Framework.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

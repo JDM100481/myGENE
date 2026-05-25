@@ -2,30 +2,37 @@
 
 ## Purpose
 
-Store stewardship, continuity, governance, financial organization, property review, and advisor-preparation notes.
+Family Office knowledge for stewardship, continuity, assets, liabilities, governance, risk, property review, and advisor preparation.
 
-## Typical Contents
+## Contents
 
-- Net worth summaries
-- Asset inventories
-- Liability summaries
-- Cashflow reviews
+- Stewardship notes
+- Asset and liability summaries
+- Cashflow review notes
 - Property portfolio notes
 - Governance notes
 - Risk registers
 - Advisor-ready briefs
 
-## Relationship to myGENE Memory
-
-Family Office notes may update project memory, asset/document memory, relationship memory, and decision memory. Sensitive financial details require approval and careful handling.
-
 ## Naming Conventions
 
-- Use topic plus date for reviews: `YYYY-MM-DD - <Topic>.md`.
-- Use stable names for standing references: `<Topic>.md`.
+- YYYY-MM-DD - Family Office Review.md
+- <Topic> - Family Office.md
+- <Asset or Matter> - Review.md
+
+## Relationship to myGENE Memory
+
+Family Office notes support project memory, document memory, relationship memory, and decision memory. Sensitive financial, legal, family, property, and identity information requires strict handling.
 
 ## Examples
 
-- `2026-05-25 - Weekly Family Office Review.md`
-- `Asset Inventory.md`
-- `Property Portfolio.md`
+- 2026-05-25 - Family Office Review.md
+- Dream Forest Properties - Family Office.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

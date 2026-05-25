@@ -2,9 +2,9 @@
 
 ## Purpose
 
-Store asset-related notes, references, summaries, and stewardship context.
+Asset-related summaries, stewardship notes, references, risks, and review records.
 
-## Typical Contents
+## Contents
 
 - Asset summaries
 - Property notes
@@ -14,17 +14,24 @@ Store asset-related notes, references, summaries, and stewardship context.
 - Risk notes
 - Advisor questions
 
-## Relationship to myGENE Memory
-
-Asset notes may feed family office memory, document memory, decision memory, and project memory. Sensitive financial details require privacy review.
-
 ## Naming Conventions
 
-- Use asset or property name: `<Asset Name>.md`.
-- For reviews: `YYYY-MM-DD - <Asset Name> Review.md`.
+- <Asset Name>.md
+- YYYY-MM-DD - Asset Review - <Asset or Category>.md
+
+## Relationship to myGENE Memory
+
+Asset notes support Family Office memory, document memory, project memory, and decision memory. Sensitive financial, property, or identity details require explicit approval before sharing or external processing.
 
 ## Examples
 
-- `Dream Forest Properties.md`
-- `Dream Forest Baguio.md`
-- `2026-05-25 - Property Portfolio Review.md`
+- Dream Forest Properties - Asset Review.md
+- 2026-05-25 - Asset Review - Property Portfolio.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.

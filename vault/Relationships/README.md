@@ -2,30 +2,36 @@
 
 ## Purpose
 
-Track durable context about people, organizations, advisors, vendors, collaborators, and institutions.
+Respectful relationship knowledge for people, organizations, advisors, partners, stakeholders, vendors, and institutions.
 
-## Typical Contents
+## Contents
 
-- Verified relationship facts
-- Role or organization type
-- Communication preferences
+- Organization records
+- Advisor records
+- Partner records
+- Stakeholder records
 - Interaction history
-- Open loops
-- Related projects
-- Related documents
-
-## Relationship to myGENE Memory
-
-Relationship notes map to myGENE relationship memory. Sensitive or unverified relationship details require human review before becoming durable memory.
+- Open loops and related projects
 
 ## Naming Conventions
 
-- People: `<Full Name>.md`.
-- Organizations: `<Organization Name>.md`.
-- Add category only when helpful.
+- <Person or Organization Name>.md
+- <Organization> - <Relationship Type>.md
+
+## Relationship to myGENE Memory
+
+Relationship notes map to relationship memory. Private or sensitive relationship details require careful handling and should not be externally shared without approval.
 
 ## Examples
 
-- `DMCV & Co.md`
-- `AskAbogado.md`
-- `Vendor - Example Provider.md`
+- DMCV & Co.md
+- AskAbogado.md
+- Example Advisor.md
+
+## Handling Rules
+
+- Keep notes human-readable and editable.
+- Separate verified facts from assumptions.
+- Use sensitivity labels where appropriate.
+- Do not promote raw captures into durable memory without review.
+- JDM remains the final authority for consequential decisions and sensitive memory updates.
