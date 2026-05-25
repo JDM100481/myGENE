@@ -17,11 +17,11 @@ Central index for stewardship, continuity, assets, liabilities, property, govern
 
 ## Core Areas
 
-- [[../Projects/Family Office OS|Family Office OS]]
-- [[../Projects/Dream Forest Properties|Dream Forest Properties]]
-- [[../Projects/Dream Forest Baguio|Dream Forest Baguio]]
-- [[../Assets/README|Assets]]
-- [[../Legal/Legal Index|Legal Index]]
+- [[Projects/Family Office OS|Family Office OS]]
+- [[Projects/Dream Forest Properties|Dream Forest Properties]]
+- [[Projects/Dream Forest Baguio|Dream Forest Baguio]]
+- [[Assets/README|Assets]]
+- [[Legal/Legal Index|Legal Index]]
 
 ## Stewardship Placeholders
 
@@ -42,3 +42,8 @@ Central index for stewardship, continuity, assets, liabilities, property, govern
 
 - This area is documentation-first and advisor-ready.
 - Human approval is required before moving money, contacting external institutions, making legal/tax/investment conclusions, or sharing sensitive records.
+
+## Navigation Backlinks
+
+- [[Home|Home]]
+- [[JDM Dashboard|JDM Dashboard]]

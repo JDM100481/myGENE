@@ -17,12 +17,12 @@ Central index for Digicom ecosystem architecture and related digital infrastruct
 
 ## Core Areas
 
-- [[../Projects/Digicom|Digicom]]
-- [[../Projects/IAM.ME|IAM.ME]]
-- [[../Projects/myCHAT|myCHAT]]
-- [[../Projects/Digizen ID|Digizen ID]]
-- [[../Projects/PiZO - PiZONet|PiZO / PiZONet]]
-- [[../Projects/DigiComRev|DigiComRev]]
+- [[Projects/Digicom|Digicom]]
+- [[Projects/IAM.ME|IAM.ME]]
+- [[Projects/myCHAT|myCHAT]]
+- [[Projects/Digizen ID|Digizen ID]]
+- [[Projects/PiZO - PiZONet|PiZO / PiZONet]]
+- [[Projects/DigiComRev|DigiComRev]]
 
 ## Architecture Placeholders
 
@@ -43,3 +43,8 @@ Central index for Digicom ecosystem architecture and related digital infrastruct
 
 - Keep MVP architecture separate from future-state architecture.
 - Regulated finance, telecom, identity, privacy, security, or external commitments require JDM approval and legal review as appropriate.
+
+## Navigation Backlinks
+
+- [[Home|Home]]
+- [[JDM Dashboard|JDM Dashboard]]

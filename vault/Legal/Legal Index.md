@@ -35,11 +35,11 @@ This area supports legal information, issue spotting, and attorney-ready organiz
 
 ## Related Projects
 
-- [[../Projects/BatasKo|BatasKo]]
-- [[../Projects/AskAbogado|AskAbogado]]
-- [[../Projects/DMCV & Co.|DMCV & Co.]]
-- [[../Projects/Digicom|Digicom]]
-- [[../Projects/Family Office OS|Family Office OS]]
+- [[Projects/BatasKo|BatasKo]]
+- [[Projects/AskAbogado|AskAbogado]]
+- [[Projects/DMCV & Co.|DMCV & Co.]]
+- [[Projects/Digicom|Digicom]]
+- [[Projects/Family Office OS|Family Office OS]]
 
 ## Navigation Placeholders
 
@@ -51,3 +51,8 @@ This area supports legal information, issue spotting, and attorney-ready organiz
 
 - Legal, contract, regulatory, property, finance, telecom, privacy, and governance matters may require professional review.
 - Human approval is required before contacting external counsel or sharing documents.
+
+## Navigation Backlinks
+
+- [[Home|Home]]
+- [[JDM Dashboard|JDM Dashboard]]

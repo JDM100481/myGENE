@@ -15,7 +15,7 @@ related_documents: []
 
 Central navigation page for project continuity records.
 
-Project notes should align with [[../../memory/projects/project_registry|Project Registry]] and separate verified facts from assumptions.
+Project notes should align with memory/projects/project_registry.md and separate verified facts from assumptions.
 
 ## Active / High Priority
 
@@ -48,4 +48,9 @@ Project notes should align with [[../../memory/projects/project_registry|Project
 
 - Update project status only when documented or approved by JDM.
 - Do not invent owners, dependencies, milestones, or risks.
-- Link material choices to [[../Decisions/Decision Index|Decision Index]].
+- Link material choices to [[Decisions/Decision Index|Decision Index]].
+
+## Navigation Backlinks
+
+- [[Home|Home]]
+- [[JDM Dashboard|JDM Dashboard]]

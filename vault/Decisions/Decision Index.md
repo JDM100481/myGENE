@@ -42,11 +42,16 @@ Decision records preserve what was decided, why it was decided, what alternative
 ## Related Guidance
 
 - [[Decision Log Guide]]
-- [[../../workflows/decision_logging|Decision Logging Workflow]]
-- [[../../docs/obsidian_integration_strategy_v2|Obsidian Integration Strategy v2]]
+- workflows/decision_logging.md
+- docs/obsidian_integration_strategy_v2.md
 
 ## Review Notes
 
 - JDM is the default final decision maker.
 - Agents may recommend but do not make consequential decisions.
 - Sensitive decisions require explicit approval before action or durable memory updates.
+
+## Navigation Backlinks
+
+- [[Home|Home]]
+- [[JDM Dashboard|JDM Dashboard]]

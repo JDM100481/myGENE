@@ -19,19 +19,19 @@ Relationship notes may include people, organizations, advisors, partners, stakeh
 
 ## Organizations
 
-- Placeholder: [[Organization Name]]
+- Placeholder: Placeholder: Organization Name
 
 ## Advisors
 
-- Placeholder: [[Advisor Name]]
+- Placeholder: Placeholder: Advisor Name
 
 ## Partners
 
-- Placeholder: [[Partner Name]]
+- Placeholder: Placeholder: Partner Name
 
 ## Stakeholders
 
-- Placeholder: [[Stakeholder Name]]
+- Placeholder: Placeholder: Stakeholder Name
 
 ## Support / Professional Services
 
@@ -49,3 +49,8 @@ Relationship notes may include people, organizations, advisors, partners, stakeh
 - Separate verified facts from assumptions.
 - Do not store unnecessary sensitive personal details.
 - Do not externally share relationship notes without JDM approval.
+
+## Navigation Backlinks
+
+- [[Home|Home]]
+- [[JDM Dashboard|JDM Dashboard]]
